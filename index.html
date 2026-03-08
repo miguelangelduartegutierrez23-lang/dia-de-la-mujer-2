@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Día de la Madre</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<section class="bloque">
+
+    <!-- Rosas en esquinas -->
+    <div class="tulipan top-left">🌹</div>
+    <div class="tulipan top-right">🌹</div>
+    <div class="tulipan bottom-left">🌹</div>
+    <div class="tulipan bottom-right">🌹</div>
+
+    <h1>🌸 Feliz Día de la Madre</h1>
+
+    <p>
+        Hola mamá.  
+        Hice esta pequeña página para desearte un feliz Día de la Madre.  
+        Es un pequeño detalle para agradecerte por todo lo que haces cada día.
+    </p>
+
+</section>
+
+<section class="bloque">
+
+    <!-- Rosas en esquinas -->
+    <div class="tulipan top-left">🌹</div>
+    <div class="tulipan top-right">🌹</div>
+    <div class="tulipan bottom-left">🌹</div>
+    <div class="tulipan bottom-right">🌹</div>
+
+    <h2>💜 Sobre el Día de la Mujer</h2>
+
+    <p>
+        Para mí, el Día de la Mujer también es una oportunidad para reconocer a mi mamá,
+        por su esfuerzo, su dedicación y todo lo que hace cada día.<br><br>
+
+        Su forma de seguir adelante, cuidar de su familia y enfrentar las cosas
+        con fuerza es algo que siempre voy a valorar.
+    </p>
+
+</section>
+
+<section class="bloque">
+
+    <!-- Rosas en esquinas -->
+    <div class="tulipan top-left">🌹</div>
+    <div class="tulipan top-right">🌹</div>
+    <div class="tulipan bottom-left">🌹</div>
+    <div class="tulipan bottom-right">🌹</div>
+
+    <h2>🌷 Cualidades de mi mamá</h2>
+
+    <p>Puedes tocar los botones para ver un pequeño mensaje.</p>
+
+    <div class="botones">
+
+        <button onclick="mostrarMensaje('esfuerzo')">Esfuerzo</button>
+        <button onclick="mostrarMensaje('perseverancia')">Perseverancia</button>
+        <button onclick="mostrarMensaje('actitud')">Actitud</button>
+
+    </div>
+
+    <p id="mensaje"></p>
+
+</section>
+
+<script>
+
+let mensajeActual = "";
+
+function mostrarMensaje(tipo){
+
+    const contenedor = document.getElementById("mensaje");
+
+    if(mensajeActual === tipo){
+        contenedor.innerText = "";
+        mensajeActual = "";
+        return;
+    }
+
+    let texto = "";
+
+    if(tipo === "esfuerzo"){
+        texto = "Mamá, tu esfuerzo en todo lo que haces cada día es algo que siempre voy a admirar y valorar.";
+    }
+
+    if(tipo === "perseverancia"){
+        texto = "Tu forma de seguir adelante incluso en momentos difíciles es una muestra de tu gran fuerza.";
+    }
+
+    if(tipo === "actitud"){
+        texto = "Tu actitud y tu manera de enfrentar las cosas siempre ayudan a que todo siga adelante.";
+    }
+
+    contenedor.innerText = texto;
+    mensajeActual = tipo;
+}
+
+</script>
+
+<section class="bloque">
+
+    <!-- Rosas en esquinas -->
+    <div class="tulipan top-left">🌹</div>
+    <div class="tulipan top-right">🌹</div>
+    <div class="tulipan bottom-left">🌹</div>
+    <div class="tulipan bottom-right">🌹</div>
+
+    <h2>🌼 Frase del día</h2>
+
+    <p>
+        Mamá, que siempre encuentres motivos para seguir adelante con tus metas,
+        y que cada paso que des te acerque un poco más a todo lo que deseas lograr.
+    </p>
+
+</section>
+
+<section class="bloque">
+
+    <!-- Rosas en esquinas -->
+    <div class="tulipan top-left">🌹</div>
+    <div class="tulipan top-right">🌹</div>
+    <div class="tulipan bottom-left">🌹</div>
+    <div class="tulipan bottom-right">🌹</div>
+
+    <h2>🌟 Mensaje sorpresa</h2>
+
+    <p>Puedes tocar el botón para ver el mensaje.</p>
+
+    <button class="boton-sorpresa" onclick="mostrarSorpresa()">👉 Ver mensaje</button>
+
+    <p id="mensajeSorpresa"></p>
+
+</section>
+
+<script>
+let sorpresaAbierta = false;
+
+function mostrarSorpresa(){
+    const contenedor = document.getElementById("mensajeSorpresa");
+
+    if(sorpresaAbierta){
+        contenedor.innerText = "";
+        sorpresaAbierta = false;
+    } else {
+        contenedor.innerText =
+        "Mamá, hoy quiero aprovechar para decirte lo mucho que te admiro y agradezco todo lo que haces. " +
+        "Espero que tengas un Día de la Madre lleno de momentos tranquilos, sonrisas y alegría. " +
+        "Que cada paso que des te acerque a tus sueños y que siempre recuerdes lo valiosa que eres para mí. " +
+        "Gracias por tu paciencia, tu amor y tu dedicación diaria. ¡Disfruta tu día al máximo!";
+        sorpresaAbierta = true;
+    }
+}
+</script>
+
+<section class="bloque">
+
+    <!-- Rosas en esquinas -->
+    <div class="tulipan top-left">🌹</div>
+    <div class="tulipan top-right">🌹</div>
+    <div class="tulipan bottom-left">🌹</div>
+    <div class="tulipan bottom-right">🌹</div>
+
+    <h2>🌺 Pequeñas frases</h2>
+
+    <p>Toca una tarjeta para ver una frase dedicada a ti, mamá.</p>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta" onclick="toggleTarjeta(this)">
+            <h3>Tarjeta 1</h3>
+            <p class="contenido">Cada día es una nueva oportunidad para sonreír, aprender y disfrutar de los pequeños momentos, mamá.</p>
+        </div>
+
+        <div class="tarjeta" onclick="toggleTarjeta(this)">
+            <h3>Tarjeta 2</h3>
+            <p class="contenido">Las metas se alcanzan paso a paso, y siempre me inspiras a seguir adelante con tu ejemplo de esfuerzo y amor.</p>
+        </div>
+
+        <div class="tarjeta" onclick="toggleTarjeta(this)">
+            <h3>Tarjeta 3</h3>
+            <p class="contenido">Siempre es buen momento para aprender algo nuevo y crecer, y tu cariño me motiva a hacerlo cada día.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+function toggleTarjeta(tarjeta){
+    const contenido = tarjeta.querySelector(".contenido");
+    if(contenido.style.display === "block"){
+        contenido.style.display = "none";
+    } else {
+        contenido.style.display = "block";
+    }
+}
+</script>
+<section class="bloque">
+
+    <!-- Rosas en esquinas -->
+    <div class="tulipan top-left">🌹</div>
+    <div class="tulipan top-right">🌹</div>
+    <div class="tulipan bottom-left">🌹</div>
+    <div class="tulipan bottom-right">🌹</div>
+
+    <h2>✨ Cierre</h2>
+
+    <p>Puedes tocar el botón para ver un mensaje especial.</p>
+
+    <button class="boton-sorpresa" onclick="mostrarCierre()">💜 Ver mensaje</button>
+
+    <p id="mensajeCierre"></p>
+
+</section>
+
+<script>
+let cierreAbierto = false;
+
+function mostrarCierre() {
+    const contenedor = document.getElementById("mensajeCierre");
+
+    if(cierreAbierto){
+        contenedor.innerText = "";
+        cierreAbierto = false;
+    } else {
+        contenedor.innerText = 
+        "Mamá, gracias por tomarte un momento para ver esta página. Espero que sientas todo el cariño, la admiración y la gratitud que tenemos por ti. Que este Día de la Mujer te recuerde lo valiosa, fuerte y maravillosa que eres, y que cada pequeño momento de hoy te llene de alegría y sonrisas. ¡Te quiero mucho!";
+        cierreAbierto = true;
+    }
+}
+</script>
+</body>
+</html>
